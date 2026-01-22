@@ -145,19 +145,22 @@ flowchart LR
   F --> G[Analysis-Ready Dataset]
 ```
 ---
-## Optional AI Reflection Prompt
+## AI Reflection Prompt
 
-After completing the lab and generating your data-quality checks, use an AI assistant of your choice and ask:
+Before starting the lab, use an AI assistant of your choice and ask:
 
 > **“What are the most common data-quality risks in real-world datasets, and how can analysts detect them early?”**
 
-Use the response to reflect on your lab work:
+As you review the response, reflect on the following questions:
 
-- Which data-quality risks were addressed by your automated checks and assertions?
-- Which issues required manual inspection or contextual judgement?
-- How would these validation practices scale if the dataset were significantly larger or updated regularly?
+- Which data-quality risks do you expect to encounter in this lab’s dataset?
+- Which of these risks can be detected using automated checks or assertions?
+- Which issues might require human judgement or contextual understanding?
+- How could early detection of these risks improve the reliability of correlation or regression analysis later?
 
-This reflection helps connect hands-on validation techniques with real-world analytical workflows.
+Keep these reflections in mind as you design and implement your data-validation checks in the lab.
+
+This prompt is intended to help you approach the lab with a critical, quality-first analytical mindset.
 
 ---
 
