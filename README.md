@@ -1,69 +1,184 @@
-# Module Name
+# Module 9 — Data Validation and Quality Assurance
 
-**Session Time:** # minutes
+**Session Time:** 120 minutes
 
 ---
 
 ## Prerequisites
-* Pre-req here
-* Pre-req here
-* Please put n/a if none are needed
+
+- Python fundamentals (functions, conditionals)
+- Working with Pandas DataFrames
+- Basic exploratory data analysis (EDA)
+- Completion of **Module 8 — APIs and Web Scraping**
 
 ---
 
-## Table of Contents 
+## Session Breakdown
 
-1. Title of Section - link directly
-2. Title of Section - link directly
-3. Title of Section - link directly
-4. etc.
+| Segment | Topic                                             | Duration (minutes) |
+|--------:|---------------------------------------------------|--------------------|
+| 1       | Introduction to Data Quality                      | 10                 |
+| 2       | Common Data Quality Issues                        | 15                 |
+| 3       | Data Validation with Pandas                       | 25                 |
+| 4       | Assertions, Rules, and Automated Checks           | 20                 |
+| 5       | Reproducible Data Quality Reporting               | 20                 |
+|         | **Lab — Data Validation and Quality Assurance**   | **30**             |
 
 ---
 
 ## Learning Objectives
 
 By the end of this module, you'll be able to:
-- Learning objectives #1
-- Learning objective #2
-- etc.
+
+- Apply data-quality checks and assertions to validate datasets  
+- Detect and handle errors, anomalies, and inconsistencies in source data  
+- Design validation rules aligned with analytical goals  
+- Generate and document a reproducible data-quality report for project files  
+- Communicate data-quality findings clearly and transparently  
 
 ---
 
-## What You Will Learn 
+## What You Will Learn
 
-Content goes here // continue until you reach the end. Include examples, tables, images (when needed), and code practice / follow alongs.
+In this module, you move from **exploring data** to **trusting data**.
 
----
+High-quality analysis depends on **reliable inputs**. Before performing correlation, regression, or modelling, analysts must ensure that datasets are:
 
-## Theory Section Title
+- Complete  
+- Consistent  
+- Accurate  
+- Fit for purpose  
 
-Content goes here // continue until you reach the end. Include examples, tables, images (when needed), and code practice / follow alongs. 
-
----
-
-## Theory Section Title
-
-Content goes here // continue until you reach the end. Include examples, tables, images (when needed), and code practice / follow alongs. 
+You’ll learn how to **systematically validate datasets**, identify issues early, and document data quality decisions in a reproducible way.
 
 ---
 
-## Theory Section Title
+## Introduction to Data Quality
 
-Content goes here // continue until you reach the end. Include examples, tables, images (when needed), and code practice / follow alongs. 
+Data quality refers to how well a dataset supports its intended analytical use.
+
+Even datasets that “look fine” can contain issues such as:
+
+- Missing or null values  
+- Invalid ranges or impossible values  
+- Duplicates  
+- Inconsistent formats  
+- Logical contradictions between fields  
+
+Unchecked, these issues can lead to **misleading conclusions** and unreliable models.
 
 ---
 
-## Wrap-Up Reflection 
-- Reflection question #1
-- Reflection question #2
-- Reflection question #3
+## Common Data Quality Issues
+
+Typical problems analysts encounter include:
+
+- **Missing data** — incomplete records  
+- **Outliers and anomalies** — extreme or unexpected values  
+- **Type mismatches** — numeric values stored as strings  
+- **Inconsistent categories** — e.g. `"yes"`, `"Yes"`, `"Y"`  
+- **Duplicate records** — repeated rows or identifiers  
+
+Identifying these issues early is a critical step in responsible analytics.
 
 ---
 
-## Resources 
+## Data Validation with Pandas
 
-- Include links to important resources the learners can reference
-- Link
-- Link
-- Link
-- etc. 
+Pandas provides practical tools for validating datasets.
+
+You can:
+
+- Check for missing values using `isna()`  
+- Validate ranges and conditions with boolean logic  
+- Detect duplicates with `duplicated()`  
+- Inspect distributions and value counts  
+
+Validation is not just about cleaning — it’s about **confirming assumptions**.
+
+---
+
+## Assertions and Automated Checks
+
+Assertions allow you to formalise expectations about your data.
+
+Examples include:
+
+- Ensuring no negative values in revenue columns  
+- Confirming unique identifiers are truly unique  
+- Verifying dates fall within expected ranges  
+
+By encoding these checks in code, you can:
+
+- Automate validation  
+- Catch issues early  
+- Make pipelines more robust  
+
+Assertions turn informal assumptions into enforceable rules.
+
+---
+
+## Reproducible Data Quality Reporting
+
+Data quality work should be **documented and reproducible**.
+
+A good data-quality report explains:
+
+- What checks were applied  
+- What issues were found  
+- How they were handled  
+- Any remaining limitations  
+
+Clear reporting ensures transparency and builds trust in downstream analysis.
+
+---
+
+## Conceptual Data Quality Workflow
+
+```mermaid
+flowchart LR
+  A[Raw Dataset] --> B[Initial Inspection]
+  B --> C[Validation Rules]
+  C --> D[Assertions & Checks]
+  D --> E[Issues Identified]
+  E --> F[Documented Quality Report]
+  F --> G[Analysis-Ready Dataset]
+```
+---
+## Optional AI Reflection Prompt
+
+After completing the lab and generating your data-quality checks, use an AI assistant of your choice and ask:
+
+> **“What are the most common data-quality risks in real-world datasets, and how can analysts detect them early?”**
+
+Use the response to reflect on your lab work:
+
+- Which data-quality risks were addressed by your automated checks and assertions?
+- Which issues required manual inspection or contextual judgement?
+- How would these validation practices scale if the dataset were significantly larger or updated regularly?
+
+This reflection helps connect hands-on validation techniques with real-world analytical workflows.
+
+---
+
+## Wrap-Up Reflection
+
+- Why is data validation essential before performing correlation or regression analysis?
+- What risks arise when assumptions about data quality are implicit rather than explicitly tested?
+- How does producing a documented data-quality report improve trust and reproducibility in analytics projects?
+
+---
+
+## Resources
+
+- **Pandas Documentation**  
+  https://pandas.pydata.org/docs/
+
+- **Pandas User Guide — Missing Data**  
+  https://pandas.pydata.org/docs/user_guide/missing_data.html
+
+- **Great Expectations — Data Quality Concepts**  
+  https://docs.greatexpectations.io/
+
+- **Real Python — Data Validation with Pandas**  
+  https://realpython.com/pandas-dataframe-validation/
