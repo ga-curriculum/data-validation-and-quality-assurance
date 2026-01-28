@@ -1,4 +1,4 @@
-# Lab — Validating and Reporting Data Quality  
+# Lab: Validating and Reporting Data Quality  
 **Module 9 — Data Validation and Quality Assurance**
 
 **Estimated Time:** 30–40 minutes
